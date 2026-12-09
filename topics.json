@@ -3,240 +3,480 @@
     "slug": "components",
     "label": "Components",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/svelte-files"
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-files",
+    "labels": {
+      "en": "Components",
+      "fr": "Composants",
+      "ru": "Компоненты",
+      "zh": "组件"
+    }
   },
   {
     "slug": "template-syntax",
     "label": "Template Syntax",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/basic-markup"
+    "docUrl": "https://svelte.dev/docs/svelte/basic-markup",
+    "labels": {
+      "en": "Template Syntax",
+      "fr": "Syntaxe de template",
+      "ru": "Синтаксис шаблонов",
+      "zh": "模板语法"
+    }
   },
   {
     "slug": "reactivity",
     "label": "Reactivity",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/what-are-runes"
+    "docUrl": "https://svelte.dev/docs/svelte/what-are-runes",
+    "labels": {
+      "en": "Reactivity",
+      "fr": "Réactivité",
+      "ru": "Реактивность",
+      "zh": "响应性"
+    }
   },
   {
     "slug": "reactive-statements",
     "label": "Reactive Statements",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/legacy-overview"
+    "docUrl": "https://svelte.dev/docs/svelte/legacy-overview",
+    "labels": {
+      "en": "Reactive Statements",
+      "fr": "Déclarations réactives",
+      "ru": "Реактивные выражения",
+      "zh": "响应式语句"
+    }
   },
   {
     "slug": "props",
     "label": "Props",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/$props"
+    "docUrl": "https://svelte.dev/docs/svelte/$props",
+    "labels": {
+      "en": "Props",
+      "fr": "Props",
+      "ru": "Пропсы",
+      "zh": "Props"
+    }
   },
   {
     "slug": "events",
     "label": "Events",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/basic-markup"
+    "docUrl": "https://svelte.dev/docs/svelte/basic-markup",
+    "labels": {
+      "en": "Events",
+      "fr": "Événements",
+      "ru": "События",
+      "zh": "事件"
+    }
   },
   {
     "slug": "bindings",
     "label": "Bindings",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/bind"
+    "docUrl": "https://svelte.dev/docs/svelte/bind",
+    "labels": {
+      "en": "Bindings",
+      "fr": "Liaisons",
+      "ru": "Привязки",
+      "zh": "绑定"
+    }
   },
   {
     "slug": "conditionals",
     "label": "Conditionals",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/if"
+    "docUrl": "https://svelte.dev/docs/svelte/if",
+    "labels": {
+      "en": "Conditionals",
+      "fr": "Instructions conditionnelles",
+      "ru": "Условные конструкции",
+      "zh": "条件语句"
+    }
   },
   {
     "slug": "loops",
     "label": "Loops",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/each"
+    "docUrl": "https://svelte.dev/docs/svelte/each",
+    "labels": {
+      "en": "Loops",
+      "fr": "Boucles",
+      "ru": "Циклы",
+      "zh": "循环"
+    }
   },
   {
     "slug": "slots",
     "label": "Slots",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/legacy-slots"
+    "docUrl": "https://svelte.dev/docs/svelte/legacy-slots",
+    "labels": {
+      "en": "Slots",
+      "fr": "Slots",
+      "ru": "Слоты",
+      "zh": "插槽"
+    }
   },
   {
     "slug": "snippets",
     "label": "Snippets",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/snippet"
+    "docUrl": "https://svelte.dev/docs/svelte/snippet",
+    "labels": {
+      "en": "Snippets",
+      "fr": "Snippets",
+      "ru": "Сниппеты",
+      "zh": "代码片段"
+    }
   },
   {
     "slug": "styling",
     "label": "Styling",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/style"
+    "docUrl": "https://svelte.dev/docs/svelte/style",
+    "labels": {
+      "en": "Styling",
+      "fr": "Mise en style",
+      "ru": "Стилизация",
+      "zh": "样式"
+    }
   },
   {
     "slug": "component-composition",
     "label": "Component Composition",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/overview"
+    "docUrl": "https://svelte.dev/docs/svelte/overview",
+    "labels": {
+      "en": "Component Composition",
+      "fr": "Composition de composants",
+      "ru": "Композиция компонентов",
+      "zh": "组件组合"
+    }
   },
   {
     "slug": "event-modifiers",
     "label": "Event Modifiers",
     "group": "Core",
-    "docUrl": "https://svelte.dev/docs/svelte/legacy-on"
+    "docUrl": "https://svelte.dev/docs/svelte/legacy-on",
+    "labels": {
+      "en": "Event Modifiers",
+      "fr": "Modificateurs d'événements",
+      "ru": "Модификаторы событий",
+      "zh": "事件修饰符"
+    }
   },
   {
     "slug": "stores",
     "label": "Stores",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/stores"
+    "docUrl": "https://svelte.dev/docs/svelte/stores",
+    "labels": {
+      "en": "Stores",
+      "fr": "Stores",
+      "ru": "Сторы",
+      "zh": "Store"
+    }
   },
   {
     "slug": "readable-stores",
     "label": "Readable Stores",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/svelte-store"
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-store",
+    "labels": {
+      "en": "Readable Stores",
+      "fr": "Stores lisibles",
+      "ru": "Читаемые сторы",
+      "zh": "可读 Store"
+    }
   },
   {
     "slug": "writable-stores",
     "label": "Writable Stores",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/svelte-store"
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-store",
+    "labels": {
+      "en": "Writable Stores",
+      "fr": "Stores inscriptibles",
+      "ru": "Записываемые сторы",
+      "zh": "可写 Store"
+    }
   },
   {
     "slug": "derived-stores",
     "label": "Derived Stores",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/svelte-store"
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-store",
+    "labels": {
+      "en": "Derived Stores",
+      "fr": "Stores dérivés",
+      "ru": "Производные сторы",
+      "zh": "派生 Store"
+    }
   },
   {
     "slug": "context",
     "label": "Context",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/context"
+    "docUrl": "https://svelte.dev/docs/svelte/context",
+    "labels": {
+      "en": "Context",
+      "fr": "Contexte",
+      "ru": "Контекст",
+      "zh": "上下文"
+    }
   },
   {
     "slug": "runes",
     "label": "Runes",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/what-are-runes"
+    "docUrl": "https://svelte.dev/docs/svelte/what-are-runes",
+    "labels": {
+      "en": "Runes",
+      "fr": "Runes",
+      "ru": "Руны",
+      "zh": "Runes"
+    }
   },
   {
     "slug": "state-runes",
     "label": "State Runes",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/$state"
+    "docUrl": "https://svelte.dev/docs/svelte/$state",
+    "labels": {
+      "en": "State Runes",
+      "fr": "Runes d'état",
+      "ru": "Руны состояния",
+      "zh": "State Runes"
+    }
   },
   {
     "slug": "derived-runes",
     "label": "Derived Runes",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/$derived"
+    "docUrl": "https://svelte.dev/docs/svelte/$derived",
+    "labels": {
+      "en": "Derived Runes",
+      "fr": "Runes dérivées",
+      "ru": "Производные руны",
+      "zh": "派生 Runes"
+    }
   },
   {
     "slug": "effect-runes",
     "label": "Effect Runes",
     "group": "State and runes",
-    "docUrl": "https://svelte.dev/docs/svelte/$effect"
+    "docUrl": "https://svelte.dev/docs/svelte/$effect",
+    "labels": {
+      "en": "Effect Runes",
+      "fr": "Runes d'effet",
+      "ru": "Руны эффектов",
+      "zh": "Effect Runes"
+    }
   },
   {
     "slug": "lifecycle",
     "label": "Lifecycle",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/svelte/lifecycle-hooks"
+    "docUrl": "https://svelte.dev/docs/svelte/lifecycle-hooks",
+    "labels": {
+      "en": "Lifecycle",
+      "fr": "Cycle de vie",
+      "ru": "Жизненный цикл",
+      "zh": "生命周期"
+    }
   },
   {
     "slug": "actions",
     "label": "Actions",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/svelte/use"
+    "docUrl": "https://svelte.dev/docs/svelte/use",
+    "labels": {
+      "en": "Actions",
+      "fr": "Actions",
+      "ru": "Действия",
+      "zh": "操作"
+    }
   },
   {
     "slug": "transitions",
     "label": "Transitions",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/svelte/transition"
+    "docUrl": "https://svelte.dev/docs/svelte/transition",
+    "labels": {
+      "en": "Transitions",
+      "fr": "Transitions",
+      "ru": "Переходы",
+      "zh": "过渡"
+    }
   },
   {
     "slug": "animations",
     "label": "Animations",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/svelte/animate"
+    "docUrl": "https://svelte.dev/docs/svelte/animate",
+    "labels": {
+      "en": "Animations",
+      "fr": "Animations",
+      "ru": "Анимации",
+      "zh": "动画"
+    }
   },
   {
     "slug": "sveltekit",
     "label": "SvelteKit",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/kit/introduction"
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "labels": {
+      "en": "SvelteKit",
+      "fr": "SvelteKit",
+      "ru": "SvelteKit",
+      "zh": "SvelteKit"
+    }
   },
   {
     "slug": "routing",
     "label": "Routing",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/kit/routing"
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "labels": {
+      "en": "Routing",
+      "fr": "Routage",
+      "ru": "Маршрутизация",
+      "zh": "路由"
+    }
   },
   {
     "slug": "load-functions",
     "label": "Load Functions",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/kit/load"
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "labels": {
+      "en": "Load Functions",
+      "fr": "Fonctions de chargement",
+      "ru": "Функции загрузки",
+      "zh": "加载函数"
+    }
   },
   {
     "slug": "forms",
     "label": "Forms",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/kit/form-actions"
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "labels": {
+      "en": "Forms",
+      "fr": "Formulaires",
+      "ru": "Формы",
+      "zh": "表单"
+    }
   },
   {
     "slug": "server-side-rendering",
     "label": "Server-Side Rendering",
     "group": "Advanced",
-    "docUrl": "https://svelte.dev/docs/kit/page-options"
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "labels": {
+      "en": "Server-Side Rendering",
+      "fr": "Rendu côté serveur",
+      "ru": "Рендеринг на стороне сервера",
+      "zh": "服务器端渲染"
+    }
   },
   {
     "slug": "compiler",
     "label": "Compiler",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/svelte/svelte-compiler"
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-compiler",
+    "labels": {
+      "en": "Compiler",
+      "fr": "Compilateur",
+      "ru": "Компилятор",
+      "zh": "编译器"
+    }
   },
   {
     "slug": "vite-plugin",
     "label": "Vite Plugin",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/kit/integrations"
+    "docUrl": "https://svelte.dev/docs/kit/integrations",
+    "labels": {
+      "en": "Vite Plugin",
+      "fr": "Plugin Vite",
+      "ru": "Плагин Vite",
+      "zh": "Vite 插件"
+    }
   },
   {
     "slug": "svelte-typescript",
     "label": "Svelte TypeScript",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/svelte/typescript"
+    "docUrl": "https://svelte.dev/docs/svelte/typescript",
+    "labels": {
+      "en": "Svelte TypeScript",
+      "fr": "Svelte TypeScript",
+      "ru": "Svelte TypeScript",
+      "zh": "Svelte TypeScript"
+    }
   },
   {
     "slug": "testing",
     "label": "Testing",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/svelte/testing"
+    "docUrl": "https://svelte.dev/docs/svelte/testing",
+    "labels": {
+      "en": "Testing",
+      "fr": "Tests",
+      "ru": "Тестирование",
+      "zh": "测试"
+    }
   },
   {
     "slug": "devtools",
     "label": "Devtools",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/kit/debugging"
+    "docUrl": "https://svelte.dev/docs/kit/debugging",
+    "labels": {
+      "en": "Devtools",
+      "fr": "Devtools",
+      "ru": "Инструменты разработчика",
+      "zh": "开发工具"
+    }
   },
   {
     "slug": "accessibility",
     "label": "Accessibility",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/kit/accessibility"
+    "docUrl": "https://svelte.dev/docs/kit/accessibility",
+    "labels": {
+      "en": "Accessibility",
+      "fr": "Accessibilité",
+      "ru": "Доступность",
+      "zh": "无障碍"
+    }
   },
   {
     "slug": "performance",
     "label": "Performance",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/kit/performance"
+    "docUrl": "https://svelte.dev/docs/kit/performance",
+    "labels": {
+      "en": "Performance",
+      "fr": "Performance",
+      "ru": "Производительность",
+      "zh": "性能"
+    }
   },
   {
     "slug": "deployment",
     "label": "Deployment",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/kit/adapters"
+    "docUrl": "https://svelte.dev/docs/kit/adapters",
+    "labels": {
+      "en": "Deployment",
+      "fr": "Déploiement",
+      "ru": "Деплой",
+      "zh": "部署"
+    }
   }
 ]
