@@ -1,17 +1,242 @@
 [
   {
-    "slug": "fundamentals",
-    "label": "Fundamentals",
-    "group": "Core"
+    "slug": "components",
+    "label": "Components",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-files"
   },
   {
-    "slug": "async",
-    "label": "Async Patterns",
-    "group": "Core"
+    "slug": "template-syntax",
+    "label": "Template Syntax",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/basic-markup"
   },
   {
-    "slug": "tooling",
-    "label": "Tooling",
-    "group": "Ecosystem"
+    "slug": "reactivity",
+    "label": "Reactivity",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/what-are-runes"
+  },
+  {
+    "slug": "reactive-statements",
+    "label": "Reactive Statements",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/legacy-overview"
+  },
+  {
+    "slug": "props",
+    "label": "Props",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/$props"
+  },
+  {
+    "slug": "events",
+    "label": "Events",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/basic-markup"
+  },
+  {
+    "slug": "bindings",
+    "label": "Bindings",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/bind"
+  },
+  {
+    "slug": "conditionals",
+    "label": "Conditionals",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/if"
+  },
+  {
+    "slug": "loops",
+    "label": "Loops",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/each"
+  },
+  {
+    "slug": "slots",
+    "label": "Slots",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/legacy-slots"
+  },
+  {
+    "slug": "snippets",
+    "label": "Snippets",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/snippet"
+  },
+  {
+    "slug": "styling",
+    "label": "Styling",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/style"
+  },
+  {
+    "slug": "component-composition",
+    "label": "Component Composition",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/overview"
+  },
+  {
+    "slug": "event-modifiers",
+    "label": "Event Modifiers",
+    "group": "Core",
+    "docUrl": "https://svelte.dev/docs/svelte/legacy-on"
+  },
+  {
+    "slug": "stores",
+    "label": "Stores",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/stores"
+  },
+  {
+    "slug": "readable-stores",
+    "label": "Readable Stores",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-store"
+  },
+  {
+    "slug": "writable-stores",
+    "label": "Writable Stores",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-store"
+  },
+  {
+    "slug": "derived-stores",
+    "label": "Derived Stores",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-store"
+  },
+  {
+    "slug": "context",
+    "label": "Context",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/context"
+  },
+  {
+    "slug": "runes",
+    "label": "Runes",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/what-are-runes"
+  },
+  {
+    "slug": "state-runes",
+    "label": "State Runes",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/$state"
+  },
+  {
+    "slug": "derived-runes",
+    "label": "Derived Runes",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/$derived"
+  },
+  {
+    "slug": "effect-runes",
+    "label": "Effect Runes",
+    "group": "State and runes",
+    "docUrl": "https://svelte.dev/docs/svelte/$effect"
+  },
+  {
+    "slug": "lifecycle",
+    "label": "Lifecycle",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/svelte/lifecycle-hooks"
+  },
+  {
+    "slug": "actions",
+    "label": "Actions",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/svelte/use"
+  },
+  {
+    "slug": "transitions",
+    "label": "Transitions",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/svelte/transition"
+  },
+  {
+    "slug": "animations",
+    "label": "Animations",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/svelte/animate"
+  },
+  {
+    "slug": "sveltekit",
+    "label": "SvelteKit",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/kit/introduction"
+  },
+  {
+    "slug": "routing",
+    "label": "Routing",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/kit/routing"
+  },
+  {
+    "slug": "load-functions",
+    "label": "Load Functions",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/kit/load"
+  },
+  {
+    "slug": "forms",
+    "label": "Forms",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions"
+  },
+  {
+    "slug": "server-side-rendering",
+    "label": "Server-Side Rendering",
+    "group": "Advanced",
+    "docUrl": "https://svelte.dev/docs/kit/page-options"
+  },
+  {
+    "slug": "compiler",
+    "label": "Compiler",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/svelte/svelte-compiler"
+  },
+  {
+    "slug": "vite-plugin",
+    "label": "Vite Plugin",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/kit/integrations"
+  },
+  {
+    "slug": "svelte-typescript",
+    "label": "Svelte TypeScript",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/svelte/typescript"
+  },
+  {
+    "slug": "testing",
+    "label": "Testing",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/svelte/testing"
+  },
+  {
+    "slug": "devtools",
+    "label": "Devtools",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/kit/debugging"
+  },
+  {
+    "slug": "accessibility",
+    "label": "Accessibility",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/kit/accessibility"
+  },
+  {
+    "slug": "performance",
+    "label": "Performance",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/kit/performance"
+  },
+  {
+    "slug": "deployment",
+    "label": "Deployment",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/kit/adapters"
   }
 ]
