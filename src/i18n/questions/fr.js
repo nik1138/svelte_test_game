@@ -126,7 +126,7 @@ export const questions = [
   {
     "id": 8,
     "type": "theoretical",
-    "question": "Quelle rune marque une prop comme liable (bindable) en mode runes ?",
+    "question": "Quelle rune marque une prop comme pouvant être liée (bindable) en mode runes ?",
     "options": [
       "$bindable",
       "$state.raw",
@@ -203,7 +203,7 @@ export const questions = [
       "use:value"
     ],
     "correctIndex": 0,
-    "explanation": "bind:value maintient la valeur du champ et une variable synchronisées. Les liaisons exigent une variable inscriptible, et non une expression constante.",
+    "explanation": "bind:value maintient la valeur du champ et une variable synchronisées. Les liaisons exigent une variable modifiable, et non une expression constante.",
     "docUrl": "https://svelte.dev/docs/svelte/bind",
     "topics": [
       "bindings"
@@ -357,7 +357,7 @@ export const questions = [
       "Uniquement pendant le développement"
     ],
     "correctIndex": 1,
-    "explanation": "Svelte porte les styles en ajoutant une classe générée aux éléments correspondants du composant. Les sélecteurs inutilisés sont supprimés.",
+    "explanation": "Svelte limite la portée des styles en ajoutant une classe générée aux éléments correspondants du composant. Les sélecteurs inutilisés sont supprimés.",
     "docUrl": "https://svelte.dev/docs/svelte/style",
     "topics": [
       "styling"
@@ -903,7 +903,7 @@ export const questions = [
   {
     "id": 53,
     "type": "practical",
-    "question": "Que ce composant journalise-t-il au montage ?\n<script>\n  let count = $state(0);\n  $effect(() => console.log(count));\n</script>",
+    "question": "Que journalise ce composant au montage ?",
     "options": [
       "Rien",
       "undefined",
@@ -1178,7 +1178,7 @@ export const questions = [
   {
     "id": 69,
     "type": "practical",
-    "question": "Que ce snippet rend-il ?\n{#snippet greeting(name)}\n  <p>Hi {name}</p>\n{/snippet}\n{@render greeting(\"Ada\")}",
+    "question": "Que rend ce snippet ?",
     "options": [
       "Hi name",
       "Hi {name}",
@@ -1598,7 +1598,7 @@ export const questions = [
   {
     "id": 93,
     "type": "practical",
-    "question": "Que ce composant journalise-t-il à la destruction ?\n<script>\n  import { onDestroy } from \"svelte\";\n  onDestroy(() => console.log(\"bye\"));\n</script>",
+    "question": "Que journalise ce composant à la destruction ?",
     "options": [
       "À chaque mise à jour",
       "Lorsque le composant est détruit",
@@ -1867,7 +1867,7 @@ export const questions = [
       "bind:value"
     ],
     "correctIndex": 3,
-    "explanation": "bind:value maintient la valeur du champ et une variable inscriptible synchronisées. Les changements dans un sens ou l'autre mettent à jour l'autre côté.",
+    "explanation": "bind:value maintient la valeur du champ et une variable modifiable synchronisées. Les changements dans un sens ou l'autre mettent à jour l'autre côté.",
     "docUrl": "https://svelte.dev/docs/svelte/bind",
     "topics": [
       "bindings"
@@ -2004,7 +2004,7 @@ export const questions = [
       "Un proxy $state et une méthode update"
     ],
     "correctIndex": 1,
-    "explanation": "Un store est tout objet doté d'une méthode subscribe qui appelle l'abonné avec la valeur actuelle et renvoie une fonction de désabonnement. Les stores inscriptibles ajoutent set et update.",
+    "explanation": "Un store est tout objet doté d'une méthode subscribe qui appelle l'abonné avec la valeur actuelle et renvoie une fonction de désabonnement. Les stores modifiables ajoutent set et update.",
     "docUrl": "https://svelte.dev/docs/svelte/stores",
     "topics": [
       "stores"
@@ -2030,7 +2030,7 @@ export const questions = [
   {
     "id": 118,
     "type": "theoretical",
-    "question": "Quelle méthode de store inscriptible reçoit la valeur actuelle et renvoie la suivante ?",
+    "question": "Quelle méthode de store modifiable reçoit la valeur actuelle et renvoie la suivante ?",
     "options": [
       "subscribe",
       "get",
@@ -3608,7 +3608,7 @@ export const questions = [
   {
     "id": 210,
     "type": "theoretical",
-    "question": "Que ajoute use:enhance à un formulaire SvelteKit ?",
+    "question": "Qu'ajoute use:enhance à un formulaire SvelteKit ?",
     "options": [
       "Une validation côté serveur",
       "Des jetons CSRF automatiques",
@@ -4389,7 +4389,7 @@ export const questions = [
     "type": "practical",
     "question": "Que devient le paragraphe au fur et à mesure de la saisie ?\n<script>\n  let text = $state(\"hi\");\n</script>\n<input bind:value={text} />\n<p>{text}</p>",
     "options": [
-      "Il commence à hi et suit la saisie",
+      "Il commence par hi et suit la saisie",
       "Il reste vide",
       "Il reste à hi indéfiniment",
       "C'est une erreur de compilation"

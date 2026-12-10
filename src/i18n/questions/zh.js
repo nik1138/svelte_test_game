@@ -126,7 +126,7 @@ export const questions = [
   {
     "id": 8,
     "type": "theoretical",
-    "question": "哪种 rune 将某个 prop 标记为可绑定的？",
+    "question": "哪种 rune 在 runes 模式下将某个 prop 标记为可绑定的？",
     "options": [
       "$bindable",
       "$state.raw",
@@ -2508,7 +2508,7 @@ export const questions = [
   {
     "id": 146,
     "type": "theoretical",
-    "question": "哪个 Svelte 函数在不读取值的情况下检查上下键是否存在？",
+    "question": "哪个 Svelte 函数在不读取值的情况下检查上下文键是否存在？",
     "options": [
       "getContext",
       "hasContext",
@@ -3287,7 +3287,7 @@ export const questions = [
       "仅发出警告"
     ],
     "correctIndex": 1,
-    "explanation": "动画要求 each 块带 key，且被动画元素是其直接子元素。此处每个块没有 key。",
+    "explanation": "动画要求 each 块带 key，且被动画元素是其直接子元素。这个 each 块没有 key。",
     "docUrl": "https://svelte.dev/docs/svelte/animate",
     "topics": [
       "animations"
@@ -4144,7 +4144,7 @@ export const questions = [
   {
     "id": 241,
     "type": "theoretical",
-    "question": "CSS 如何作用域限制到单个 Svelte 组件？",
+    "question": "CSS 如何被限定在单个 Svelte 组件内？",
     "options": [
       "使用 :global",
       "添加 module 属性",
@@ -4282,7 +4282,7 @@ export const questions = [
   {
     "id": 249,
     "type": "theoretical",
-    "question": "建议用哪个工具找出包中最大的包？",
+    "question": "建议用哪个工具找出打包产物中最大的包？",
     "options": [
       "svelte-check",
       "adapter-static",

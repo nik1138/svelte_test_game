@@ -2595,7 +2595,7 @@ export const questions = [
   {
     "id": 151,
     "type": "practical",
-    "question": "Что покажет абзац после одного нажатия?\\n<script>\\n  let n = $state(4);\\n</script>\\n<button onclick={() => n++}>Add</button>\\n<p>{n}</p>",
+    "question": "Что покажет абзац после одного нажатия?\n<script>\n  let n = $state(4);\n</script>\n<button onclick={() => n++}>Add</button>\n<p>{n}</p>",
     "options": [
       "4",
       "5",
@@ -2612,7 +2612,7 @@ export const questions = [
   {
     "id": 152,
     "type": "practical",
-    "question": "Что будет выведено в абзаце?\\n<script>\\n  let n = $state(3);\\n  let doubled = $derived(n * 2);\\n</script>\\n<p>{doubled}</p>",
+    "question": "Что будет выведено в абзаце?\n<script>\n  let n = $state(3);\n  let doubled = $derived(n * 2);\n</script>\n<p>{doubled}</p>",
     "options": [
       "6",
       "3",
@@ -2629,7 +2629,7 @@ export const questions = [
   {
     "id": 153,
     "type": "practical",
-    "question": "Что будет записано в лог при монтировании и после одного нажатия?\\n<script>\\n  let n = $state(0);\\n  $effect(() => { console.log(n); });\\n</script>\\n<button onclick={() => n = 1}>Set</button>",
+    "question": "Что будет записано в лог при монтировании и после одного нажатия?\n<script>\n  let n = $state(0);\n  $effect(() => { console.log(n); });\n</script>\n<button onclick={() => n = 1}>Set</button>",
     "options": [
       "1, затем 0",
       "0, затем 1",
@@ -2646,7 +2646,7 @@ export const questions = [
   {
     "id": 154,
     "type": "practical",
-    "question": "Что выводит <Card name=\"Ada\" />?\\n<!-- Card.svelte -->\\n<script>\\n  let { name } = $props();\\n</script>\\n<p>{name}</p>",
+    "question": "Что выводит <Card name=\"Ada\" />?\n<!-- Card.svelte -->\n<script>\n  let { name } = $props();\n</script>\n<p>{name}</p>",
     "options": [
       "{name}",
       "undefined",
@@ -2663,9 +2663,9 @@ export const questions = [
   {
     "id": 155,
     "type": "practical",
-    "question": "Что происходит при отправке этой формы?\\n<script>\\n  let done = $state(false);\\n</script>\\n<form onsubmit={(e) => { e.preventDefault(); done = true; }}>\\n  <button>Send</button>\\n</form>",
+    "question": "Что происходит при отправке этой формы?\n<script>\n  let done = $state(false);\n</script>\n<form onsubmit={(e) => { e.preventDefault(); done = true; }}>\n  <button>Send</button>\n</form>",
     "options": [
-      "Браузер уходит с страницы",
+      "Браузер уходит со страницы",
       "Действие по умолчанию предотвращается, и done становится true",
       "Происходит ошибка компиляции",
       "Обработчик запускается дважды"
@@ -2680,7 +2680,7 @@ export const questions = [
   {
     "id": 156,
     "type": "practical",
-    "question": "Что появится в абзаце после ввода hi?\\n<script>\\n  let text = $state(\"\");\\n</script>\\n<input bind:value={text} />\\n<p>{text}</p>",
+    "question": "Что появится в абзаце после ввода hi?\n<script>\n  let text = $state(\"\");\n</script>\n<input bind:value={text} />\n<p>{text}</p>",
     "options": [
       "Пустая строка",
       "undefined",
@@ -2697,7 +2697,7 @@ export const questions = [
   {
     "id": 157,
     "type": "practical",
-    "question": "Что выводится изначально?\\n<script>\\n  let ok = $state(false);\\n</script>\\n{#if ok}<p>Welcome</p>{:else}<p>Guest</p>{/if}",
+    "question": "Что выводится изначально?\n<script>\n  let ok = $state(false);\n</script>\n{#if ok}<p>Welcome</p>{:else}<p>Guest</p>{/if}",
     "options": [
       "Guest",
       "Welcome",
@@ -2714,7 +2714,7 @@ export const questions = [
   {
     "id": 158,
     "type": "practical",
-    "question": "Что выведет этот код после нажатия кнопки?\\n<script>\\n  let items = $state([\"a\", \"b\"]);\\n</script>\\n<button onclick={() => items = [\"b\", \"a\"]}>Flip</button>\\n{#each items as item (item)}<p>{item}</p>{/each}",
+    "question": "Что выведет этот код после нажатия кнопки?\n<script>\n  let items = $state([\"a\", \"b\"]);\n</script>\n<button onclick={() => items = [\"b\", \"a\"]}>Flip</button>\n{#each items as item (item)}<p>{item}</p>{/each}",
     "options": [
       "a, затем b",
       "Ничего",
@@ -2731,7 +2731,7 @@ export const questions = [
   {
     "id": 159,
     "type": "practical",
-    "question": "Что выводит этот фрагмент?\\n{#snippet label(text)}\\n  <b>{text}</b>\\n{/snippet}\\n{@render label(\"Go\")}",
+    "question": "Что выводит этот фрагмент?\n{#snippet label(text)}\n  <b>{text}</b>\n{/snippet}\n{@render label(\"Go\")}",
     "options": [
       "<b>Go</b>",
       "<b>text</b>",
@@ -2748,7 +2748,7 @@ export const questions = [
   {
     "id": 160,
     "type": "practical",
-    "question": "Что записывает в лог этот скрипт?\\n<script>\\n  import { writable } from \"svelte/store\";\\n  const n = writable(2);\\n  n.subscribe((v) => console.log(v));\\n  n.set(5);\\n</script>",
+    "question": "Что записывает в лог этот скрипт?\n<script>\n  import { writable } from \"svelte/store\";\n  const n = writable(2);\n  n.subscribe((v) => console.log(v));\n  n.set(5);\n</script>",
     "options": [
       "Только 5",
       "2, затем 5",
@@ -2765,7 +2765,7 @@ export const questions = [
   {
     "id": 161,
     "type": "practical",
-    "question": "Что записывает в лог этот скрипт?\\n<script>\\n  import { readable } from \"svelte/store\";\\n  const label = readable(\"ready\", () => {});\\n  label.subscribe((v) => console.log(v));\\n</script>",
+    "question": "Что записывает в лог этот скрипт?\n<script>\n  import { readable } from \"svelte/store\";\n  const label = readable(\"ready\", () => {});\n  label.subscribe((v) => console.log(v));\n</script>",
     "options": [
       "Ничего",
       "ready дважды",
@@ -2782,7 +2782,7 @@ export const questions = [
   {
     "id": 162,
     "type": "practical",
-    "question": "Что записывает в лог этот скрипт?\\n<script>\\n  import { writable, derived } from \"svelte/store\";\\n  const n = writable(2);\\n  const squared = derived(n, ($n) => $n * $n);\\n  squared.subscribe((v) => console.log(v));\\n  n.set(3);\\n</script>",
+    "question": "Что записывает в лог этот скрипт?\n<script>\n  import { writable, derived } from \"svelte/store\";\n  const n = writable(2);\n  const squared = derived(n, ($n) => $n * $n);\n  squared.subscribe((v) => console.log(v));\n  n.set(3);\n</script>",
     "options": [
       "Только 4",
       "4, затем 9",
@@ -2799,7 +2799,7 @@ export const questions = [
   {
     "id": 163,
     "type": "practical",
-    "question": "Что выводит Child?\\n<!-- Parent.svelte -->\\n<script>import { setContext } from \"svelte\"; setContext(\"theme\", \"dark\");</script>\\n<Child />\\n<!-- Child.svelte -->\\n<script>import { getContext } from \"svelte\"; const theme = getContext(\"theme\");</script>\\n<p>{theme}</p>",
+    "question": "Что выводит Child?\n<!-- Parent.svelte -->\n<script>import { setContext } from \"svelte\"; setContext(\"theme\", \"dark\");</script>\n<Child />\n<!-- Child.svelte -->\n<script>import { getContext } from \"svelte\"; const theme = getContext(\"theme\");</script>\n<p>{theme}</p>",
     "options": [
       "undefined",
       "{theme}",
@@ -2816,7 +2816,7 @@ export const questions = [
   {
     "id": 164,
     "type": "practical",
-    "question": "Когда появляется запись в логе?\\n<script>\\n  import { onMount } from \"svelte\";\\n  onMount(() => console.log(\"mounted\"));\\n</script>\\n<p>Ready</p>",
+    "question": "Когда появляется запись в логе?\n<script>\n  import { onMount } from \"svelte\";\n  onMount(() => console.log(\"mounted\"));\n</script>\n<p>Ready</p>",
     "options": [
       "На сервере и в браузере",
       "Только в браузере после монтирования",
@@ -2833,7 +2833,7 @@ export const questions = [
   {
     "id": 165,
     "type": "practical",
-    "question": "Что будет записано в лог, когда div смонтируется, а затем размонтируется?\\n<script>\\n  function ping(node) {\\n    console.log(\"action\");\\n    return { destroy() { console.log(\"gone\"); } };\\n  }\\n</script>\\n<div use:ping></div>",
+    "question": "Что будет записано в лог, когда div смонтируется, а затем размонтируется?\n<script>\n  function ping(node) {\n    console.log(\"action\");\n    return { destroy() { console.log(\"gone\"); } };\n  }\n</script>\n<div use:ping></div>",
     "options": [
       "action, затем gone",
       "Только gone",
@@ -2850,7 +2850,7 @@ export const questions = [
   {
     "id": 166,
     "type": "practical",
-    "question": "Что происходит при нажатии Hide?\\n<script>\\n  import { fade } from \"svelte/transition\";\\n  let visible = $state(true);\\n</script>\\n<button onclick={() => visible = false}>Hide</button>\\n{#if visible}<p transition:fade>Bye</p>{/if}",
+    "question": "Что происходит при нажатии Hide?\n<script>\n  import { fade } from \"svelte/transition\";\n  let visible = $state(true);\n</script>\n<button onclick={() => visible = false}>Hide</button>\n{#if visible}<p transition:fade>Bye</p>{/if}",
     "options": [
       "Элемент удаляется мгновенно",
       "Элемент затухает перед удалением",
@@ -2867,7 +2867,7 @@ export const questions = [
   {
     "id": 167,
     "type": "practical",
-    "question": "Что происходит при нажатии Swap?\\n<script>\\n  import { flip } from \"svelte/animate\";\\n  let items = $state([{ id: 1 }, { id: 2 }]);\\n  function swap() { items = items.slice().reverse(); }\\n</script>\\n<button onclick={swap}>Swap</button>\\n{#each items as item (item.id)}\\n  <p animate:flip>{item.id}</p>\\n{/each}",
+    "question": "Что происходит при нажатии Swap?\n<script>\n  import { flip } from \"svelte/animate\";\n  let items = $state([{ id: 1 }, { id: 2 }]);\n  function swap() { items = items.slice().reverse(); }\n</script>\n<button onclick={swap}>Swap</button>\n{#each items as item (item.id)}\n  <p animate:flip>{item.id}</p>\n{/each}",
     "options": [
       "Происходит ошибка компиляции",
       "Ничего не двигается",
@@ -2884,7 +2884,7 @@ export const questions = [
   {
     "id": 168,
     "type": "practical",
-    "question": "Какой URL выводит этот компонент?\\n<!-- src/routes/about/+page.svelte -->\\n<h1>About</h1>",
+    "question": "Какой URL выводит этот компонент?\n<!-- src/routes/about/+page.svelte -->\n<h1>About</h1>",
     "options": [
       "/src/routes/about",
       "/pages/about",
@@ -2902,7 +2902,7 @@ export const questions = [
   {
     "id": 169,
     "type": "practical",
-    "question": "Что выводится по адресу /blog/hello?\\n<!-- src/routes/blog/[slug]/+page.js -->\\nexport const load = ({ params }) => ({ slug: params.slug });\\n<!-- +page.svelte -->\\n<script>\\n  let { data } = $props();\\n</script>\\n<p>{data.slug}</p>",
+    "question": "Что выводится по адресу /blog/hello?\n<!-- src/routes/blog/[slug]/+page.js -->\nexport const load = ({ params }) => ({ slug: params.slug });\n<!-- +page.svelte -->\n<script>\n  let { data } = $props();\n</script>\n<p>{data.slug}</p>",
     "options": [
       "slug",
       "hello",
@@ -2920,7 +2920,7 @@ export const questions = [
   {
     "id": 170,
     "type": "practical",
-    "question": "Что выводит страница?\\n<!-- +page.js -->\\nexport const load = () => ({ title: \"News\" });\\n<!-- +page.svelte -->\\n<script>\\n  let { data } = $props();\\n</script>\\n<h1>{data.title}</h1>",
+    "question": "Что выводит страница?\n<!-- +page.js -->\nexport const load = () => ({ title: \"News\" });\n<!-- +page.svelte -->\n<script>\n  let { data } = $props();\n</script>\n<h1>{data.title}</h1>",
     "options": [
       "title",
       "undefined",
@@ -2937,7 +2937,7 @@ export const questions = [
   {
     "id": 171,
     "type": "practical",
-    "question": "Что происходит при отправке формы?\\n<script>\\n  import { enhance } from \"$app/forms\";\\n</script>\\n<form method=\"POST\" use:enhance>\\n  <button>Save</button>\\n</form>",
+    "question": "Что происходит при отправке формы?\n<script>\n  import { enhance } from \"$app/forms\";\n</script>\n<form method=\"POST\" use:enhance>\n  <button>Save</button>\n</form>",
     "options": [
       "Всегда происходит полная навигация",
       "Отправка улучшается без полной перезагрузки",
@@ -2954,7 +2954,7 @@ export const questions = [
   {
     "id": 172,
     "type": "practical",
-    "question": "Что сервер отправляет для этой страницы?\\n<!-- +page.js -->\\nexport const ssr = false;\\n<!-- +page.svelte -->\\n<script>\\n  let text = $state(\"client\");\\n</script>\\n<p>{text}</p>",
+    "question": "Что сервер отправляет для этой страницы?\n<!-- +page.js -->\nexport const ssr = false;\n<!-- +page.svelte -->\n<script>\n  let text = $state(\"client\");\n</script>\n<p>{text}</p>",
     "options": [
       "HTML, содержащий client",
       "Никакой разметки компонента страницы на сервере",
@@ -2971,7 +2971,7 @@ export const questions = [
   {
     "id": 173,
     "type": "practical",
-    "question": "Что содержит js.code?\\n<script>\\n  import { compile } from \"svelte/compiler\";\\n  const { js } = compile(\"<p>Hi</p>\", { generate: \"client\" });\\n</script>",
+    "question": "Что содержит js.code?\n<script>\n  import { compile } from \"svelte/compiler\";\n  const { js } = compile(\"<p>Hi</p>\", { generate: \"client\" });\n</script>",
     "options": [
       "Исходную разметку",
       "Только разобранное AST",
@@ -2988,7 +2988,7 @@ export const questions = [
   {
     "id": 174,
     "type": "practical",
-    "question": "Какой массив плагинов правильно запускает это приложение SvelteKit?\\n// vite.config.js\\nimport { sveltekit } from \"@sveltejs/kit/vite\";\\nimport { defineConfig } from \"vite\";\\nexport default defineConfig({ plugins: [sveltekit()] });",
+    "question": "Какой массив плагинов правильно запускает это приложение SvelteKit?\n// vite.config.js\nimport { sveltekit } from \"@sveltejs/kit/vite\";\nimport { defineConfig } from \"vite\";\nexport default defineConfig({ plugins: [sveltekit()] });",
     "options": [
       "plugins: [svelte()]",
       "Плагин не нужен",
@@ -3005,7 +3005,7 @@ export const questions = [
   {
     "id": 175,
     "type": "practical",
-    "question": "Что svelte-check сообщает для <Child />?\\n<!-- Child.svelte -->\\n<script lang=\"ts\">\\n  interface Props { count: number }\\n  let { count }: Props = $props();\\n</script>\\n<p>{count}</p>",
+    "question": "Что svelte-check сообщает для <Child />?\n<!-- Child.svelte -->\n<script lang=\"ts\">\n  interface Props { count: number }\n  let { count }: Props = $props();\n</script>\n<p>{count}</p>",
     "options": [
       "Ошибок нет",
       "Отсутствует обязательный пропс count",
@@ -3022,7 +3022,7 @@ export const questions = [
   {
     "id": 176,
     "type": "practical",
-    "question": "После рендера и одного нажатия чему равен button.textContent?\\n<!-- Counter.svelte -->\\n<script>\\n  let n = $state(0);\\n</script>\\n<button onclick={() => n++}>Count {n}</button>",
+    "question": "После рендера и одного нажатия чему равен button.textContent?\n<!-- Counter.svelte -->\n<script>\n  let n = $state(0);\n</script>\n<button onclick={() => n++}>Count {n}</button>",
     "options": [
       "Count 0",
       "Count 1",
@@ -3039,7 +3039,7 @@ export const questions = [
   {
     "id": 177,
     "type": "practical",
-    "question": "Какой вид в DevTools лучше всего подходит для проверки visible после нажатия?\\n<script>\\n  let visible = $state(false);\\n</script>\\n<button onclick={() => visible = !visible}>Toggle</button>\\n{#if visible}<p>Open</p>{/if}",
+    "question": "Какой вид в DevTools лучше всего подходит для проверки visible после нажатия?\n<script>\n  let visible = $state(false);\n</script>\n<button onclick={() => visible = !visible}>Toggle</button>\n{#if visible}<p>Open</p>{/if}",
     "options": [
       "Сетевые запросы",
       "Дерево компонентов и состояние",
@@ -3056,7 +3056,7 @@ export const questions = [
   {
     "id": 178,
     "type": "practical",
-    "question": "Какое предупреждение компилятора наиболее вероятно?\\n<img src=\"cat.png\">\\n<button onclick={() => {}}>Save</button>",
+    "question": "Какое предупреждение компилятора наиболее вероятно?\n<img src=\"cat.png\">\n<button onclick={() => {}}>Save</button>",
     "options": [
       "У изображения нет атрибута alt",
       "Кнопке нужен класс",
@@ -3073,7 +3073,7 @@ export const questions = [
   {
     "id": 179,
     "type": "practical",
-    "question": "Что эта ссылка просит сделать SvelteKit?\\n<a href=\"/docs\" data-sveltekit-preload-data=\"hover\">Docs</a>",
+    "question": "Что эта ссылка просит сделать SvelteKit?\n<a href=\"/docs\" data-sveltekit-preload-data=\"hover\">Docs</a>",
     "options": [
       "Предзагружать код и данные при наведении",
       "Принудительно перезагружать страницу",
@@ -3091,7 +3091,7 @@ export const questions = [
   {
     "id": 180,
     "type": "practical",
-    "question": "На какой вид развертывания нацелена эта конфигурация?\\n// svelte.config.js\\nimport adapter from \"@sveltejs/adapter-static\";\\nexport default { kit: { adapter: adapter() } };\\n// +layout.js\\nexport const prerender = true;",
+    "question": "На какой вид развертывания нацелена эта конфигурация?\n// svelte.config.js\nimport adapter from \"@sveltejs/adapter-static\";\nexport default { kit: { adapter: adapter() } };\n// +layout.js\nexport const prerender = true;",
     "options": [
       "Статические файлы",
       "Только Node-сервер",
@@ -3108,7 +3108,7 @@ export const questions = [
   {
     "id": 181,
     "type": "practical",
-    "question": "Что происходит при компиляции этого компонента?\\n<script>\\n  let n = $state(0);\\n  $: doubled = n * 2;\\n</script>\\n<p>{doubled}</p>",
+    "question": "Что происходит при компиляции этого компонента?\n<script>\n  let n = $state(0);\n  $: doubled = n * 2;\n</script>\n<p>{doubled}</p>",
     "options": [
       "Он компилируется без результата",
       "Выдаётся только предупреждение",
@@ -3126,7 +3126,7 @@ export const questions = [
   {
     "id": 182,
     "type": "practical",
-    "question": "Что показывается после нажатия Mutate?\\n<script>\\n  let user = $state.raw({ name: \"Ada\" });\\n</script>\\n<button onclick={() => user.name = \"Grace\"}>Mutate</button>\\n<p>{user.name}</p>",
+    "question": "Что показывается после нажатия Mutate?\n<script>\n  let user = $state.raw({ name: \"Ada\" });\n</script>\n<button onclick={() => user.name = \"Grace\"}>Mutate</button>\n<p>{user.name}</p>",
     "options": [
       "Grace",
       "Ada",
@@ -3143,7 +3143,7 @@ export const questions = [
   {
     "id": 183,
     "type": "practical",
-    "question": "Что такое plain?\\n<script>\\n  let user = $state({ name: \"Ada\" });\\n  const plain = $state.snapshot(user);\\n</script>\\n<p>{plain.name}</p>",
+    "question": "Что такое plain?\n<script>\n  let user = $state({ name: \"Ada\" });\n  const plain = $state.snapshot(user);\n</script>\n<p>{plain.name}</p>",
     "options": [
       "Реактивный прокси",
       "Обычный объект, содержащий Ada",
@@ -3160,7 +3160,7 @@ export const questions = [
   {
     "id": 184,
     "type": "practical",
-    "question": "Что выводится изначально?\\n<script>\\n  let n = $state(2);\\n  let result = $derived.by(() => {\\n    const values = [];\\n    for (let i = 0; i < n; i++) values.push(i);\\n    return values;\\n  });\\n</script>\\n<p>{result.join(\",\")}</p>",
+    "question": "Что выводится изначально?\n<script>\n  let n = $state(2);\n  let result = $derived.by(() => {\n    const values = [];\n    for (let i = 0; i < n; i++) values.push(i);\n    return values;\n  });\n</script>\n<p>{result.join(\",\")}</p>",
     "options": [
       "0,1",
       "0,1,2",
@@ -3177,7 +3177,7 @@ export const questions = [
   {
     "id": 185,
     "type": "practical",
-    "question": "Что записывается в лог после монтирования и одного нажатия?\\n<script>\\n  let id = $state(1);\\n  $effect(() => {\\n    console.log(\"watch\", id);\\n    return () => console.log(\"cleanup\", id);\\n  });\\n</script>\\n<button onclick={() => id = 2}>Next</button>",
+    "question": "Что записывается в лог после монтирования и одного нажатия?\n<script>\n  let id = $state(1);\n  $effect(() => {\n    console.log(\"watch\", id);\n    return () => console.log(\"cleanup\", id);\n  });\n</script>\n<button onclick={() => id = 2}>Next</button>",
     "options": [
       "watch 1, watch 2",
       "cleanup 1, watch 2",
@@ -3194,7 +3194,7 @@ export const questions = [
   {
     "id": 186,
     "type": "practical",
-    "question": "Когда запускается запись в лог?\\n<script>\\n  let n = $state(0);\\n  $effect.pre(() => console.log(\"pre\", n));\\n</script>\\n<button onclick={() => n++}>Add</button>\\n<p>{n}</p>",
+    "question": "Когда запускается запись в лог?\n<script>\n  let n = $state(0);\n  $effect.pre(() => console.log(\"pre\", n));\n</script>\n<button onclick={() => n++}>Add</button>\n<p>{n}</p>",
     "options": [
       "До обновления DOM",
       "Только после обновления DOM",
@@ -3211,7 +3211,7 @@ export const questions = [
   {
     "id": 187,
     "type": "practical",
-    "question": "Какой текст в серверном HTML и после гидратации?\\n<script>\\n  import { onMount } from \"svelte\";\\n  let text = $state(\"server\");\\n  onMount(() => text = \"browser\");\\n</script>\\n<p>{text}</p>",
+    "question": "Какой текст в серверном HTML и после гидратации?\n<script>\n  import { onMount } from \"svelte\";\n  let text = $state(\"server\");\n  onMount(() => text = \"browser\");\n</script>\n<p>{text}</p>",
     "options": [
       "browser, затем browser",
       "server, затем server",
@@ -3228,7 +3228,7 @@ export const questions = [
   {
     "id": 188,
     "type": "practical",
-    "question": "Что записывается в лог изначально и после нажатия Change?\\n<script>\\n  function mark(node, value) {\\n    console.log(value);\\n    return { update(next) { console.log(next); } };\\n  }\\n  let label = $state(\"a\");\\n</script>\\n<div use:mark={label}></div>\\n<button onclick={() => label = \"b\"}>Change</button>",
+    "question": "Что записывается в лог изначально и после нажатия Change?\n<script>\n  function mark(node, value) {\n    console.log(value);\n    return { update(next) { console.log(next); } };\n  }\n  let label = $state(\"a\");\n</script>\n<div use:mark={label}></div>\n<button onclick={() => label = \"b\"}>Change</button>",
     "options": [
       "Только a",
       "a, затем b",
@@ -3245,7 +3245,7 @@ export const questions = [
   {
     "id": 189,
     "type": "practical",
-    "question": "Что происходит при нажатии Show?\\n<script>\\n  import { fly } from \"svelte/transition\";\\n  let show = $state(false);\\n</script>\\n<button onclick={() => show = true}>Show</button>\\n{#if show}<p in:fly>Hello</p>{/if}",
+    "question": "Что происходит при нажатии Show?\n<script>\n  import { fly } from \"svelte/transition\";\n  let show = $state(false);\n</script>\n<button onclick={() => show = true}>Show</button>\n{#if show}<p in:fly>Hello</p>{/if}",
     "options": [
       "Абзац влетает внутрь",
       "Абзац вылетает наружу",
@@ -3262,7 +3262,7 @@ export const questions = [
   {
     "id": 190,
     "type": "practical",
-    "question": "Что происходит при нажатии Close?\\n<script>\\n  import { slide } from \"svelte/transition\";\\n  let open = $state(true);\\n</script>\\n<button onclick={() => open = false}>Close</button>\\n{#if open}<p out:slide>Panel</p>{/if}",
+    "question": "Что происходит при нажатии Close?\n<script>\n  import { slide } from \"svelte/transition\";\n  let open = $state(true);\n</script>\n<button onclick={() => open = false}>Close</button>\n{#if open}<p out:slide>Panel</p>{/if}",
     "options": [
       "Абзац остаётся навсегда",
       "Абзац уезжает, затем удаляется",
@@ -3279,7 +3279,7 @@ export const questions = [
   {
     "id": 191,
     "type": "practical",
-    "question": "Каков результат компиляции?\\n<script>\\n  import { flip } from \"svelte/animate\";\\n  let items = $state([\"a\", \"b\"]);\\n</script>\\n{#each items as item}\\n  <p animate:flip>{item}</p>\\n{/each}",
+    "question": "Каков результат компиляции?\n<script>\n  import { flip } from \"svelte/animate\";\n  let items = $state([\"a\", \"b\"]);\n</script>\n{#each items as item}\n  <p animate:flip>{item}</p>\n{/each}",
     "options": [
       "Компилируется и анимируется при монтировании",
       "Ошибка: блок each не имеет ключа",
@@ -3296,7 +3296,7 @@ export const questions = [
   {
     "id": 192,
     "type": "practical",
-    "question": "Что в абзаце, если ни один родитель не устанавливает этот контекст?\\n<script>\\n  import { getContext } from \"svelte\";\\n  const theme = getContext(\"theme\");\\n</script>\\n<p>{theme}</p>",
+    "question": "Что в абзаце, если ни один родитель не устанавливает этот контекст?\n<script>\n  import { getContext } from \"svelte\";\n  const theme = getContext(\"theme\");\n</script>\n<p>{theme}</p>",
     "options": [
       "undefined",
       "Ошибка выполнения",
@@ -3313,7 +3313,7 @@ export const questions = [
   {
     "id": 193,
     "type": "practical",
-    "question": "Что выводится после нажатия Set?\\n<script>\\n  import { writable, fromStore } from \"svelte/store\";\\n  const source = writable(1);\\n  const count = fromStore(source);\\n</script>\\n<button onclick={() => source.set(2)}>Set</button>\\n<p>{count.current}</p>",
+    "question": "Что выводится после нажатия Set?\n<script>\n  import { writable, fromStore } from \"svelte/store\";\n  const source = writable(1);\n  const count = fromStore(source);\n</script>\n<button onclick={() => source.set(2)}>Set</button>\n<p>{count.current}</p>",
     "options": [
       "1, затем 2",
       "Только 1",
@@ -3331,7 +3331,7 @@ export const questions = [
   {
     "id": 194,
     "type": "practical",
-    "question": "Что записывает это в лог?\\n<script>\\n  import { writable } from \"svelte/store\";\\n  const n = writable(4);\\n  n.update((v) => v + 1);\\n  n.subscribe((v) => console.log(v));\\n</script>",
+    "question": "Что записывает это в лог?\n<script>\n  import { writable } from \"svelte/store\";\n  const n = writable(4);\n  n.update((v) => v + 1);\n  n.subscribe((v) => console.log(v));\n</script>",
     "options": [
       "4",
       "6",
@@ -3348,7 +3348,7 @@ export const questions = [
   {
     "id": 195,
     "type": "practical",
-    "question": "Что записывает в лог этот скрипт?\\n<script>\\n  import { readable } from \"svelte/store\";\\n  const value = readable(0, () => {\\n    console.log(\"start\");\\n    return () => console.log(\"stop\");\\n  });\\n  const unsub = value.subscribe(() => {});\\n  unsub();\\n</script>",
+    "question": "Что записывает в лог этот скрипт?\n<script>\n  import { readable } from \"svelte/store\";\n  const value = readable(0, () => {\n    console.log(\"start\");\n    return () => console.log(\"stop\");\n  });\n  const unsub = value.subscribe(() => {});\n  unsub();\n</script>",
     "options": [
       "stop, затем start",
       "Только start",
@@ -3365,7 +3365,7 @@ export const questions = [
   {
     "id": 196,
     "type": "practical",
-    "question": "Что записывается в лог?\\n<script>\\n  import { writable, derived } from \"svelte/store\";\\n  const a = writable(1);\\n  const b = writable(2);\\n  const total = derived([a, b], ([$a, $b]) => $a + $b);\\n  total.subscribe((v) => console.log(v));\\n</script>",
+    "question": "Что записывается в лог?\n<script>\n  import { writable, derived } from \"svelte/store\";\n  const a = writable(1);\n  const b = writable(2);\n  const total = derived([a, b], ([$a, $b]) => $a + $b);\n  total.subscribe((v) => console.log(v));\n</script>",
     "options": [
       "12",
       "1",
@@ -3382,7 +3382,7 @@ export const questions = [
   {
     "id": 197,
     "type": "practical",
-    "question": "Какие маршруты получают эту разметку?\\n<!-- src/routes/+layout.svelte -->\\n<script>\\n  let { children } = $props();\\n</script>\\n<nav>Nav</nav>\\n{@render children()}",
+    "question": "Какие маршруты получают эту разметку?\n<!-- src/routes/+layout.svelte -->\n<script>\n  let { children } = $props();\n</script>\n<nav>Nav</nav>\n{@render children()}",
     "options": [
       "Только индексный маршрут",
       "Все дочерние маршруты под src/routes",
@@ -3390,7 +3390,7 @@ export const questions = [
       "Никакие маршруты"
     ],
     "correctIndex": 1,
-    "explanation": "Корневной layout оборачивает страницы в своём каталоге и все вложенные маршруты. Сниппет children выводит сопоставленный дочерний маршрут.",
+    "explanation": "Корневой layout оборачивает страницы в своём каталоге и все вложенные маршруты. Сниппет children выводит сопоставленный дочерний маршрут.",
     "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "routing",
@@ -3400,7 +3400,7 @@ export const questions = [
   {
     "id": 198,
     "type": "practical",
-    "question": "Какой URL выводит эту страницу?\\n<!-- src/routes/(admin)/settings/+page.svelte -->\\n<h1>Settings</h1>",
+    "question": "Какой URL выводит эту страницу?\n<!-- src/routes/(admin)/settings/+page.svelte -->\n<h1>Settings</h1>",
     "options": [
       "/(admin)/settings",
       "/admin/settings",
@@ -3417,7 +3417,7 @@ export const questions = [
   {
     "id": 199,
     "type": "practical",
-    "question": "Что происходит во время серверного рендеринга?\\n<!-- +page.server.js -->\\nexport const load = () => {\\n  const width = window.innerWidth;\\n  return { width };\\n};",
+    "question": "Что происходит во время серверного рендеринга?\n<!-- +page.server.js -->\nexport const load = () => {\n  const width = window.innerWidth;\n  return { width };\n};",
     "options": [
       "Работает и возвращает ноль",
       "Завершается ошибкой, поскольку window недоступен на сервере",
@@ -3435,7 +3435,7 @@ export const questions = [
   {
     "id": 200,
     "type": "practical",
-    "question": "Какой form action запускается при отправке?\\n<!-- +page.svelte -->\\n<form method=\"POST\" action=\"?/save\">\\n  <button>Save</button>\\n</form>\\n<!-- +page.server.js -->\\nexport const actions = { save: () => ({ saved: true }) };",
+    "question": "Какой form action запускается при отправке?\n<!-- +page.svelte -->\n<form method=\"POST\" action=\"?/save\">\n  <button>Save</button>\n</form>\n<!-- +page.server.js -->\nexport const actions = { save: () => ({ saved: true }) };",
     "options": [
       "Действие по умолчанию",
       "Действие save",
@@ -3989,7 +3989,7 @@ export const questions = [
   {
     "id": 232,
     "type": "theoretical",
-    "question": "Какой префикс автоматически подписывает на стор в компоненте Svelte?",
+    "question": "Какой префикс автоматически подписывается на стор в компоненте Svelte?",
     "options": [
       "$",
       "#",
