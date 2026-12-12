@@ -6,6 +6,7 @@ export const STORAGE_KEYS = {
   questionMode: 'svelte-test-game-question-mode',
   questionTopics: 'svelte-test-game-question-topics',
   gameMode: 'svelte-test-game-game-mode',
+  timer: 'svelte-test-game-timer',
 };
 
 export function readStoredValue(key) {
